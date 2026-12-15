@@ -101,7 +101,7 @@ The full reference, in 29 languages: https://openlibs.dev/en/lib/barcode-generat
 | `@openlibsdev/font-forge` | `^1.0.0` | MIT |
 | `@openlibsdev/image-forge` | `^1.0.0` | MIT |
 | `jsbarcode` | `^3.11.6` | MIT |
-| `jspdf` | `^2.5.2` | MIT |
+| `jspdf` | `^4.2.1` | MIT |
 | `jszip` | `^3.10.1` | (MIT OR GPL-3.0-or-later) |
 
 
