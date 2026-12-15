@@ -36,7 +36,7 @@ import { jsPDF } from "jspdf";
 import { listNamedColors, namedColorTexts, findNamedColor } from "@openlibsdev/image-forge";
 import { textFontData } from "@openlibsdev/font-forge";
 
-const APP = { name: "Barcode-Generator", version: "1.0.0", created: "2026-11-13" };
+const APP = { name: "Barcode-Generator", version: "1.0.1", created: "2026-11-13" };
 const LW = 600, LH = 360;                                   // label size, px at scale 1
 const SYSTEM_FONT = "system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif";
 const MAX_VALUES = 200;

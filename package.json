@@ -1,6 +1,6 @@
 {
   "name": "@openlibsdev/barcode-generator",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Barcodes of 18 types (Code 128, Code 39, EAN, UPC, ITF, MSI, Pharmacode, Codabar) with labels, check digits, batch numbering, CSV and printable label sheets. Export to SVG, PNG, JPEG, WebP, PDF and ZIP.",
   "type": "module",
   "main": "./src/barcode-generator.js",
