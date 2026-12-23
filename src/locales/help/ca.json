@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Primers passos",
+   "La previsualització és a la dreta (a dalt al mòbil) i es redibuixa de seguida; les targetes d'ajustos són a l'esquerra (a baix al mòbil). Trieu el tipus de codi, escriviu les dades, ajusteu l'aspecte i obriu «Exporta» a la barra d'eines per descarregar, imprimir o copiar el codi. Un clic a la previsualització l'amplia."
+  ],
+  [
+   "Tipus de codi i dades",
+   "No sabeu quin triar? CODE 128 accepta qualsevol text. EAN i UPC són codis comercials: l'últim dígit de control s'afegeix sol. La pista sota el tipus diu com han de ser les dades; en canviar el tipus s'hi posa un exemple adequat. La insígnia verda «Vàlid» vol dir que les dades encaixen amb el tipus."
+  ],
+  [
+   "Lot, numeració automàtica i CSV",
+   "A la pestanya «Lot» escriviu un valor per línia (fins a 200) i trieu el nombre de columnes; els valors no vàlids es marquen en vermell. La numeració automàtica crea una llista com SKU-0001, SKU-0002… a partir d'un prefix, inici, quantitat, pas, nombre de xifres i sufix. Els botons CSV carreguen la primera columna d'un fitxer CSV o TXT i desen la llista en CSV."
+  ],
+  [
+   "Aspecte del codi",
+   "Definiu l'amplada de les barres i l'alçada, els colors de les barres i del fons (botó de color o nom de color d'ImageMagick), un fons transparent, la mida del text sota el codi, el marge al voltant i si es mostra el text. Si el contrast entre barres i fons és massa baix per escanejar, apareix un avís."
+  ],
+  [
+   "Fons d'etiqueta i targeta blanca",
+   "Un fons converteix el codi en una etiqueta de 600 × 360: trieu un dels 20 dissenys a punt o pugeu la vostra imatge. La targeta blanca sota el codi manté la zona de silenci, així s'escaneja sobre qualsevol fons; ajusteu-ne l'arrodoniment, el farciment i la vora."
+  ],
+  [
+   "Etiqueta: títol, tipus de lletra, preu i logotip",
+   "El títol sobre el codi fa servir el bloc de text i tipus de lletra del lloc: escriviu-lo, trieu un tipus de lletra (o pugeu el vostre) i negreta o cursiva. El preu o la llegenda va sota el codi, el logotip a sobre. Amb qualsevol d'ells, el codi es col·loca sobre una targeta blanca."
+  ],
+  [
+   "Mida d'impressió i PDF",
+   "Trieu una mida d'etiqueta en rotlle (58 × 40, 40 × 30, 30 × 20 mm) o un full A4 (3 × 8, 4 × 10, 2 × 7, 5 × 13). Sense predefinit, la impressió i el PDF segueixen el nombre de columnes. La impressió és sempre sobre blanc per a un escaneig fiable."
+  ],
+  [
+   "Exportar, imprimir i copiar",
+   "A «Exporta» descarregueu PNG, JPEG, WebP o SVG (els codis d'un lot arriben en un ZIP), una pàgina PDF, una pàgina HTML o un ZIP de fitxers PNG; imprimiu; o copieu una imatge PNG, el codi SVG, un data URL o una etiqueta HTML img."
+  ],
+  [
+   "Desfer, registre i projectes",
+   "Desfés i Refés tornen enrere i endavant en cada canvi; el registre mostra accions i errors. «Desa el projecte» a Exporta conserva tots els ajustos amb el fons i el logotip; «Importa» el torna a carregar, i «Restaura la feina no desada» hi recupera el que el navegador va desar automàticament. Ctrl+Z / Ctrl+Y desfan i refan, Ctrl+S obre l'exportació, Ctrl+P imprimeix."
+  ]
+ ]
+}

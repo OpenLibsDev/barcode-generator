@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Začínáme",
+   "Náhled je vpravo (na telefonu nahoře) a hned se překresluje; karty nastavení jsou vlevo (na telefonu dole). Zvolte typ kódu, zadejte data, upravte vzhled a pak otevřete „Export“ na panelu nástrojů a kód stáhněte, vytiskněte nebo zkopírujte. Klepnutím na náhled se zvětší."
+  ],
+  [
+   "Typy kódů a data",
+   "Nevíte, který typ zvolit? CODE 128 přijme jakýkoli text. EAN a UPC jsou obchodní kódy: poslední kontrolní číslice se doplní sama. Nápověda pod typem říká, jaká data musí být; při změně typu se doplní vhodný příklad. Zelený odznak „Platný“ znamená, že data typu odpovídají."
+  ],
+  [
+   "Dávka, automatické číslování a CSV",
+   "Na kartě „Dávka“ zadejte jednu hodnotu na řádek (až 200) a zvolte počet sloupců; neplatné hodnoty jsou označeny červeně. Automatické číslování vytvoří seznam jako SKU-0001, SKU-0002… z předpony, začátku, počtu, kroku, počtu číslic a přípony. Tlačítka CSV načtou první sloupec souboru CSV nebo TXT a uloží seznam jako CSV."
+  ],
+  [
+   "Vzhled kódu",
+   "Nastavte šířku čar a výšku, barvu čar a pozadí (tlačítko barvy nebo název barvy ImageMagick), průhledné pozadí, velikost textu pod kódem, okraj kolem něj a zda se text zobrazí. Když je kontrast čar a pozadí pro skenování příliš malý, objeví se varování."
+  ],
+  [
+   "Pozadí štítku a bílá karta",
+   "Pozadí z kódu udělá štítek 600 × 360: vyberte jeden z 20 hotových návrhů nebo nahrajte vlastní obrázek. Bílá karta pod kódem drží klidovou zónu, takže se kód načte na jakémkoli pozadí; nastavte zaoblení, odsazení a okraj."
+  ],
+  [
+   "Štítek: název, písmo, cena a logo",
+   "Název nad kódem používá blok textu a písma webu: napište ho, zvolte písmo (nebo nahrajte vlastní) a tučné či kurzívu. Cena nebo popisek jde pod kód, logo nad něj. S kterýmkoli z nich leží kód na bílé kartě."
+  ],
+  [
+   "Velikost pro tisk a PDF",
+   "Zvolte velikost štítku na roli (58 × 40, 40 × 30, 30 × 20 mm) nebo rozvržení archu A4 (3 × 8, 4 × 10, 2 × 7, 5 × 13). Bez předvolby se tisk a PDF řídí počtem sloupců. Tiskne se vždy na bílou kvůli spolehlivému skenování."
+  ],
+  [
+   "Export, tisk a kopírování",
+   "V „Exportu“ stáhněte PNG, JPEG, WebP nebo SVG (kódy dávky přijdou v jednom ZIP), stránku PDF, stránku HTML nebo ZIP se soubory PNG; tiskněte; nebo zkopírujte obrázek PNG, kód SVG, data URL či značku HTML img."
+  ],
+  [
+   "Zpět, deník a projekty",
+   "Zpět a Znovu vracejí a opakují každou změnu; deník ukazuje akce a chyby. „Uložit projekt“ v Exportu uchová všechna nastavení s pozadím a logem; „Import“ ho znovu načte a „Obnovit neuloženou práci“ tam vrátí to, co prohlížeč uložil automaticky. Ctrl+Z / Ctrl+Y vrací a opakuje, Ctrl+S otevře export, Ctrl+P tiskne."
+  ]
+ ]
+}

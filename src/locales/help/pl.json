@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Pierwsze kroki",
+   "Podgląd jest po prawej (na telefonie u góry) i od razu się odświeża; karty ustawień są po lewej (na telefonie na dole). Wybierz typ kodu, wpisz dane, ustaw wygląd, a potem otwórz „Eksport” na pasku narzędzi, aby pobrać, wydrukować lub skopiować kod. Kliknięcie podglądu powiększa go."
+  ],
+  [
+   "Typy kodów i dane",
+   "Nie wiesz, który typ wybrać? CODE 128 przyjmuje dowolny tekst. EAN i UPC to kody handlowe: ostatnia cyfra kontrolna dodaje się sama. Podpowiedź pod typem mówi, jakie mają być dane; po zmianie typu wstawia się pasujący przykład. Zielona plakietka „Poprawny” oznacza, że dane pasują do typu."
+  ],
+  [
+   "Partia, automatyczna numeracja i CSV",
+   "Na karcie „Partia” wpisz jedną wartość w wierszu (do 200) i wybierz liczbę kolumn; niepoprawne wartości są oznaczone na czerwono. Automatyczna numeracja tworzy listę typu SKU-0001, SKU-0002… z przedrostka, początku, liczby, kroku, liczby cyfr i przyrostka. Przyciski CSV wczytują pierwszą kolumnę pliku CSV lub TXT i zapisują listę jako CSV."
+  ],
+  [
+   "Wygląd kodu",
+   "Ustaw szerokość kresek i wysokość, kolory kresek i tła (przycisk koloru lub nazwa koloru ImageMagick), przezroczyste tło, rozmiar napisu pod kodem, margines wokół niego i to, czy napis jest widoczny. Gdy kontrast kresek i tła jest za mały do skanowania, pojawia się ostrzeżenie."
+  ],
+  [
+   "Tło etykiety i biała karta",
+   "Tło zamienia kod w etykietę 600 × 360: wybierz jeden z 20 gotowych projektów lub wgraj własny obraz. Biała karta pod kodem zachowuje strefę ciszy, więc kod skanuje się na każdym tle; ustaw jej zaokrąglenie, odstęp i obramowanie."
+  ],
+  [
+   "Etykieta: tytuł, czcionka, cena i logo",
+   "Tytuł nad kodem korzysta z bloku tekstu i czcionki serwisu: wpisz go, wybierz czcionkę (lub wgraj własną) oraz pogrubienie lub kursywę. Cena lub podpis trafia pod kod, logo nad niego. Z każdym z nich kod leży na białej karcie."
+  ],
+  [
+   "Rozmiar do druku i PDF",
+   "Wybierz rozmiar etykiety na rolce (58 × 40, 40 × 30, 30 × 20 mm) lub układ arkusza A4 (3 × 8, 4 × 10, 2 × 7, 5 × 13). Bez ustawienia druk i PDF idą za liczbą kolumn. Druk zawsze jest na białym tle, by skanowanie było pewne."
+  ],
+  [
+   "Eksport, druk i kopiowanie",
+   "W „Eksporcie” pobierz PNG, JPEG, WebP lub SVG (kody partii przychodzą w jednym ZIP), stronę PDF, stronę HTML lub ZIP z plikami PNG; wydrukuj; albo skopiuj obraz PNG, kod SVG, data URL lub znacznik HTML img."
+  ],
+  [
+   "Cofanie, dziennik i projekty",
+   "Cofnij i Ponów cofają i przywracają każdą zmianę; dziennik pokazuje działania i błędy. „Zapisz projekt” w Eksporcie zachowuje wszystkie ustawienia z tłem i logo; „Import” wczytuje go z powrotem, a „Przywróć niezapisaną pracę” przywraca tam to, co przeglądarka zapisała automatycznie. Ctrl+Z / Ctrl+Y cofają i ponawiają, Ctrl+S otwiera eksport, Ctrl+P drukuje."
+  ]
+ ]
+}

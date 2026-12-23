@@ -6,8 +6,8 @@
  *   "jsbarcode"    the barcode engine (ES module build)
  *   "jszip"        ZIP archives (batch downloads)
  *   "jspdf"        PDF pages (label sheets)
- *   "@openlibsdev/image-forge"  ImageMagick's named colors for the color fields
- *   "@openlibsdev/font-forge"   fonts for the label text (the site's text + font block)
+ *   "image-forge"  ImageMagick's named colors for the color fields
+ *   "font-forge"   fonts for the label text (the site's text + font block)
  *
  * The settings are one flat object (see DEFAULTS). Everything below takes it:
  *
@@ -36,7 +36,7 @@ import { jsPDF } from "jspdf";
 import { listNamedColors, namedColorTexts, findNamedColor } from "@openlibsdev/image-forge";
 import { textFontData } from "@openlibsdev/font-forge";
 
-const APP = { name: "Barcode-Generator", version: "1.0.1", created: "2026-11-13" };
+const APP = { name: "Barcode-Generator", version: "1.1.0", created: "2026-11-13" };
 const LW = 600, LH = 360;                                   // label size, px at scale 1
 const SYSTEM_FONT = "system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif";
 const MAX_VALUES = 200;

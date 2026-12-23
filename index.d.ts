@@ -1,9 +1,10 @@
-// Type definitions for @openlibsdev/barcode-generator 1.0.1
-// Generated from the library's own exports by tools/build_repos.py. Documentation: https://openlibs.dev/en/lib/barcode-generator/
+// Type definitions for @openlibsdev/barcode-generator 1.1.0: the library (src/barcode-generator.js).
+// Made from the library's own exports. Documentation: https://openlibs.dev/en/lib/barcode-generator/
+
 /** Barcodes of 18 types (Code 128, Code 39, EAN, UPC, ITF, MSI, Pharmacode, Codabar) with labels, check digits, batch numbering, CSV and printable label sheets. Export to SVG, PNG, JPEG, WebP, PDF and ZIP. */
 declare const BarcodeGenerator: {
   /** Name, version and release date of the library: {name, version, created}. */
-  readonly APP: Record<string, any>;
+  readonly APP: { readonly name: string; readonly version: string; readonly created?: string; readonly [key: string]: any };
   /** Ready backgrounds by id, as SVG images. */
   readonly BACKDROPS: Record<string, any>;
   /** Backgrounds by group: [group, [[id, English name, settings], …]]. */

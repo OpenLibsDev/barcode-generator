@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Prvi koraci",
+   "Pregled je desno (na mobitelu gore) i odmah se iscrtava; kartice postavki su lijevo (na mobitelu dolje). Odaberite vrstu koda, upišite podatke, podesite izgled, a zatim otvorite „Izvoz“ na alatnoj traci da biste kod preuzeli, ispisali ili kopirali. Klik na pregled ga povećava."
+  ],
+  [
+   "Vrste kodova i podaci",
+   "Ne znate koju vrstu odabrati? CODE 128 prima bilo koji tekst. EAN i UPC trgovački su kodovi: posljednja kontrolna znamenka dodaje se sama. Savjet ispod vrste kaže kakvi podaci moraju biti; pri promjeni vrste upisuje se prikladan primjer. Zelena oznaka „Valjan“ znači da podaci odgovaraju vrsti."
+  ],
+  [
+   "Serija, automatsko numeriranje i CSV",
+   "Na kartici „Serija“ upišite jednu vrijednost po retku (do 200) i odaberite broj stupaca; nevaljane vrijednosti označene su crveno. Automatsko numeriranje stvara popis poput SKU-0001, SKU-0002… iz prefiksa, početka, broja, koraka, broja znamenki i sufiksa. Gumbi CSV učitavaju prvi stupac datoteke CSV ili TXT i spremaju popis kao CSV."
+  ],
+  [
+   "Izgled koda",
+   "Postavite širinu crta i visinu, boju crta i pozadine (gumb boje ili naziv boje ImageMagick), prozirnu pozadinu, veličinu teksta ispod koda, marginu oko njega i prikaz teksta. Kad je kontrast crta i pozadine premalen za skeniranje, pojavljuje se upozorenje."
+  ],
+  [
+   "Pozadina naljepnice i bijela kartica",
+   "Pozadina pretvara kod u naljepnicu 600 × 360: odaberite jedan od 20 gotovih dizajna ili učitajte svoju sliku. Bijela kartica ispod koda čuva tihu zonu pa se kod skenira na svakoj pozadini; podesite zaobljenje, unutarnji razmak i obrub."
+  ],
+  [
+   "Naljepnica: naslov, font, cijena i logotip",
+   "Naslov iznad koda koristi blok teksta i fonta na webu: upišite ga, odaberite font (ili učitajte svoj) te podebljano ili kurziv. Cijena ili opis ide ispod koda, logotip iznad. Uz bilo koji od njih kod stoji na bijeloj kartici."
+  ],
+  [
+   "Veličina za ispis i PDF",
+   "Odaberite veličinu naljepnice na roli (58 × 40, 40 × 30, 30 × 20 mm) ili raspored lista A4 (3 × 8, 4 × 10, 2 × 7, 5 × 13). Bez predloška ispis i PDF prate broj stupaca. Ispis je uvijek na bijelom radi pouzdanog skeniranja."
+  ],
+  [
+   "Izvoz, ispis i kopiranje",
+   "U „Izvozu“ preuzmite PNG, JPEG, WebP ili SVG (kodovi serije stižu u jednom ZIP-u), stranicu PDF, stranicu HTML ili ZIP s PNG datotekama; ispišite; ili kopirajte sliku PNG, SVG kod, data URL ili HTML oznaku img."
+  ],
+  [
+   "Poništavanje, dnevnik i projekti",
+   "Poništi i Ponovi vraćaju i ponavljaju svaku promjenu; dnevnik prikazuje radnje i pogreške. „Spremi projekt“ u Izvozu čuva sve postavke s pozadinom i logotipom; „Uvoz“ ga ponovno učitava, a „Vrati nespremljeni rad“ ondje vraća ono što je preglednik automatski spremio. Ctrl+Z / Ctrl+Y poništavaju i ponavljaju, Ctrl+S otvara izvoz, Ctrl+P ispisuje."
+  ]
+ ]
+}

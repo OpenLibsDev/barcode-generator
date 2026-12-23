@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Per iniziare",
+   "L'anteprima è a destra (in alto sul telefono) e si ridisegna subito; le schede delle impostazioni sono a sinistra (in basso sul telefono). Scegliete il tipo di codice, inserite i dati, regolate l'aspetto, poi aprite «Esporta» nella barra degli strumenti per scaricare, stampare o copiare il codice. Un clic sull'anteprima la ingrandisce."
+  ],
+  [
+   "Tipi di codice e dati",
+   "Non sapete quale scegliere? CODE 128 accetta qualsiasi testo. EAN e UPC sono codici commerciali: l'ultima cifra di controllo viene aggiunta da sola. Il suggerimento sotto il tipo dice come devono essere i dati; cambiando tipo viene inserito un esempio adatto. Il badge verde «Valido» indica che i dati sono adatti al tipo."
+  ],
+  [
+   "Lotto, numerazione automatica e CSV",
+   "Nella scheda «Lotto» inserite un valore per riga (fino a 200) e scegliete il numero di colonne; i valori non validi sono segnati in rosso. La numerazione automatica crea un elenco come SKU-0001, SKU-0002… da prefisso, inizio, quantità, passo, numero di cifre e suffisso. I pulsanti CSV caricano la prima colonna di un file CSV o TXT e salvano l'elenco in CSV."
+  ],
+  [
+   "Aspetto del codice",
+   "Impostate larghezza delle barre e altezza, colori delle barre e dello sfondo (pulsante colore o nome di colore ImageMagick), uno sfondo trasparente, la dimensione del testo sotto il codice, il margine attorno e la visualizzazione del testo. Se il contrasto tra barre e sfondo è troppo basso per la scansione compare un avviso."
+  ],
+  [
+   "Sfondo dell'etichetta e scheda bianca",
+   "Uno sfondo trasforma il codice in un'etichetta di 600 × 360: scegliete uno dei 20 modelli pronti o caricate la vostra immagine. La scheda bianca sotto il codice mantiene la zona di rispetto, così si legge su qualsiasi sfondo; regolate arrotondamento, margine interno e bordo."
+  ],
+  [
+   "Etichetta: titolo, carattere, prezzo e logo",
+   "Il titolo sopra il codice usa il blocco testo e carattere del sito: scrivetelo, scegliete un carattere (o caricatene uno vostro) e grassetto o corsivo. Il prezzo o la didascalia va sotto il codice, il logo sopra. Con uno qualsiasi di questi il codice viene posato su una scheda bianca."
+  ],
+  [
+   "Formato di stampa e PDF",
+   "Scegliete un formato di etichetta in rotolo (58 × 40, 40 × 30, 30 × 20 mm) o un foglio A4 (3 × 8, 4 × 10, 2 × 7, 5 × 13). Senza preimpostazione, stampa e PDF seguono il numero di colonne. La stampa è sempre su bianco per una lettura affidabile."
+  ],
+  [
+   "Esportazione, stampa e copia",
+   "In «Esporta» scaricate PNG, JPEG, WebP o SVG (i codici di un lotto arrivano in un ZIP), una pagina PDF, una pagina HTML o uno ZIP di file PNG; stampate; oppure copiate un'immagine PNG, il codice SVG, un data URL o un tag HTML img."
+  ],
+  [
+   "Annulla, registro e progetti",
+   "Annulla e Ripeti tornano indietro e avanti su ogni modifica; il registro elenca azioni ed errori. «Salva progetto» in Esporta conserva tutte le impostazioni con sfondo e logo; «Importa» lo ricarica, e «Ripristina il lavoro non salvato» recupera lì ciò che il browser ha salvato automaticamente. Ctrl+Z / Ctrl+Y annullano e ripetono, Ctrl+S apre l'esportazione, Ctrl+P stampa."
+  ]
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Első lépések",
+   "Az előnézet jobb oldalon van (telefonon felül), és azonnal frissül; a beállítási kártyák bal oldalon vannak (telefonon alul). Válassza ki a vonalkód típusát, írja be az adatokat, állítsa be a megjelenést, majd nyissa meg az „Exportálás” gombot az eszköztáron a letöltéshez, nyomtatáshoz vagy másoláshoz. Az előnézetre kattintva nagyítva látja."
+  ],
+  [
+   "Kódtípusok és adatok",
+   "Nem tudja, melyiket válassza? A CODE 128 bármilyen szöveget elfogad. Az EAN és az UPC kereskedelmi kódok: az utolsó ellenőrző számjegyet a program adja hozzá. A típus alatti tipp megmondja, milyen adat kell; típusváltáskor megfelelő példa kerül a mezőbe. A zöld „Érvényes” jelvény azt jelenti, hogy az adat illik a típushoz."
+  ],
+  [
+   "Köteg, automatikus számozás és CSV",
+   "A „Köteg” lapon soronként egy értéket írjon be (legfeljebb 200), és válassza ki az oszlopok számát; az érvénytelen értékek pirossal jelennek meg. Az automatikus számozás SKU-0001, SKU-0002… típusú listát készít előtagból, kezdőértékből, darabszámból, lépésből, számjegyek számából és utótagból. A CSV gombok betöltik egy CSV- vagy TXT-fájl első oszlopát, és CSV-ként mentik a listát."
+  ],
+  [
+   "A kód megjelenése",
+   "Állítsa be a vonalszélességet és a magasságot, a vonalak és a háttér színét (színgomb vagy ImageMagick-színnév), az átlátszó hátteret, a kód alatti szöveg méretét, a körülötte lévő margót és a szöveg megjelenítését. Ha a vonalak és a háttér kontrasztja túl kicsi a beolvasáshoz, figyelmeztetés jelenik meg."
+  ],
+  [
+   "Címkeháttér és fehér kártya",
+   "A háttér a kódot 600 × 360-as címkévé alakítja: válasszon a 20 kész minta közül, vagy töltsön fel saját képet. A kód alatti fehér kártya megtartja a csendes zónát, így a kód bármilyen háttéren beolvasható; állítsa be a lekerekítést, a belső margót és a szegélyt."
+  ],
+  [
+   "Címke: cím, betűtípus, ár és logó",
+   "A kód feletti cím az oldal szöveg- és betűtípus-blokkját használja: írja be, válasszon betűtípust (vagy töltsön fel sajátot), és félkövért vagy dőltet. Az ár vagy felirat a kód alá kerül, a logó fölé. Bármelyikkel a kód fehér kártyára kerül."
+  ],
+  [
+   "Nyomtatási és PDF-méret",
+   "Válasszon tekercses címkeméretet (58 × 40, 40 × 30, 30 × 20 mm) vagy A4-es ív elrendezést (3 × 8, 4 × 10, 2 × 7, 5 × 13). Előbeállítás nélkül a nyomtatás és a PDF az oszlopok számát követi. A nyomtatás mindig fehérre történik a megbízható beolvasásért."
+  ],
+  [
+   "Exportálás, nyomtatás és másolás",
+   "Az „Exportálás” ablakban töltsön le PNG-t, JPEG-et, WebP-t vagy SVG-t (a köteg kódjai egy ZIP-ben érkeznek), PDF-oldalt, HTML-oldalt vagy PNG-fájlokat tartalmazó ZIP-et; nyomtasson; vagy másoljon PNG-képet, SVG-kódot, data URL-t vagy HTML img címkét."
+  ],
+  [
+   "Visszavonás, napló és projektek",
+   "A Visszavonás és az Újra minden változtatást visszavon és megismétel; a napló a műveleteket és hibákat mutatja. Az Exportálás „Projekt mentése” gombja minden beállítást megőriz a háttérrel és a logóval; az „Importálás” visszatölti, és ott a „Nem mentett munka visszaállítása” visszahozza, amit a böngésző automatikusan mentett. A Ctrl+Z / Ctrl+Y visszavon és újra végrehajt, a Ctrl+S megnyitja az exportálást, a Ctrl+P nyomtat."
+  ]
+ ]
+}

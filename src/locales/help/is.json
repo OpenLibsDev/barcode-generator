@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Fyrstu skref",
+   "Forskoðunin er hægra megin (efst í síma) og teiknast strax upp á nýtt; stillingaspjöldin eru vinstra megin (neðst í síma). Veldu tegund strikamerkis, sláðu inn gögnin, stilltu útlitið og opnaðu svo „Flytja út“ á tækjastikunni til að sækja, prenta eða afrita kóðann. Smelltu á forskoðunina til að stækka hana."
+  ],
+  [
+   "Tegundir og gögn",
+   "Ekki viss um hvaða tegund? CODE 128 tekur við hvaða texta sem er. EAN og UPC eru verslunarkóðar: síðasta vartalan bætist sjálfkrafa við. Ábendingin undir tegundinni segir hvernig gögnin eiga að vera; þegar tegundin breytist er sett inn viðeigandi dæmi. Græna merkið „Gilt“ þýðir að gögnin passa við tegundina."
+  ],
+  [
+   "Lota, sjálfvirk númering og CSV",
+   "Á flipanum „Lota“ slærðu inn eitt gildi í línu (allt að 200) og velur fjölda dálka; ógild gildi eru merkt rauð. Sjálfvirk númering býr til lista eins og SKU-0001, SKU-0002… úr forskeyti, upphafi, fjölda, skrefi, fjölda tölustafa og viðskeyti. CSV-hnapparnir hlaða fyrsta dálki CSV- eða TXT-skrár og vista listann sem CSV."
+  ],
+  [
+   "Útlit kóðans",
+   "Stilltu breidd strika og hæð, liti strika og bakgrunns (litahnappur eða ImageMagick-litaheiti), gegnsæjan bakgrunn, stærð textans undir kóðanum, spássíuna kringum hann og hvort textinn sést. Ef andstæður strika og bakgrunns eru of litlar til skönnunar birtist viðvörun."
+  ],
+  [
+   "Bakgrunnur miðans og hvítt spjald",
+   "Bakgrunnur breytir kóðanum í 600 × 360 miða: veldu eina af 20 tilbúnum hönnunum eða hlaðaðu upp eigin mynd. Hvíta spjaldið undir kóðanum heldur kyrrðarsvæðinu, svo hann skannast á hvaða bakgrunni sem er; stilltu rúnnun, innri spássíu og kant."
+  ],
+  [
+   "Miði: titill, letur, verð og merki",
+   "Titillinn yfir kóðanum notar texta- og leturblokk vefsins: sláðu hann inn, veldu letur (eða hlaðaðu upp eigin) og feitletrað eða skáletrað. Verðið eða yfirskriftin fer undir kóðann, merkið ofan við. Með einhverju þeirra liggur kóðinn á hvítu spjaldi."
+  ],
+  [
+   "Stærð fyrir prentun og PDF",
+   "Veldu stærð rúllumiða (58 × 40, 40 × 30, 30 × 20 mm) eða A4-arkaskipan (3 × 8, 4 × 10, 2 × 7, 5 × 13). Án forstillingar fylgja prentun og PDF fjölda dálka. Alltaf er prentað á hvítt svo skönnun sé örugg."
+  ],
+  [
+   "Útflutningur, prentun og afritun",
+   "Í „Flytja út“ sækirðu PNG, JPEG, WebP eða SVG (kóðar lotu koma í einni ZIP), PDF-síðu, HTML-síðu eða ZIP með PNG-skrám; prentar; eða afritar PNG-mynd, SVG-kóða, data URL eða HTML img-merki."
+  ],
+  [
+   "Afturköllun, atvikaskrá og verkefni",
+   "Afturkalla og Endurtaka færa hverja breytingu aftur á bak og áfram; atvikaskráin sýnir aðgerðir og villur. „Vista verkefni“ í útflutningi geymir allar stillingar með bakgrunni og merki; „Flytja inn“ hleður því aftur, og „Endurheimta óvistaða vinnu“ þar skilar því sem vafrinn vistaði sjálfkrafa. Ctrl+Z / Ctrl+Y afturkalla og endurtaka, Ctrl+S opnar útflutning, Ctrl+P prentar."
+  ]
+ ]
+}

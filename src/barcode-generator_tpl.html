@@ -1,0 +1,222 @@
+<!--
+  barcode-generator_tpl.html — the template of the barcode generator: its blocks in App-Kit's frame
+  (app-kit/app-kit_tpl.html: the title bar, toolbar, heading, the "Settings" and "Result" cards, the windows).
+  barcode-generator_ui.js puts it into the page; on the site the server renders the same markup (_inc/tpl.php).
+  Texts: data-i18n keys of locales/<lang>.json. A block of the same name in the page (barcode-generator.html) replaces the block here.
+  Every setting is a field with data-key="<state key>" (BarcodeGenerator.DEFAULTS).
+-->
+
+<template data-block="result-actions">
+  <span class="badge text-bg-success d-none" id="okBadge"><i class="bi bi-check-lg" aria-hidden="true"></i> <span data-i18n="badge.valid">Valid</span></span>
+</template>
+
+<template data-block="result">
+  <div class="bc-stage rounded d-flex align-items-center justify-content-center p-3 overflow-auto" id="stage">
+    <div class="bc-label rounded d-flex align-items-center justify-content-center w-100" id="labelBox" role="button" tabindex="0" data-i18n-title="lbl.preview" title="Preview">
+      <div class="d-inline-flex" id="codeBox"><svg id="barcode"></svg></div>
+      <img id="pictureImg" class="d-none mw-100 h-auto" alt="">
+    </div>
+  </div>
+  <div class="bc-grid d-none" id="batchGrid"></div>
+  <!-- a message under the code: data-ol-states gives the look of each kind ("off": none shown) -->
+  <div id="bcStatus" class="alert py-2 px-3 small mt-3 mb-0 d-none" role="status" data-ol-states="info: alert-info; success: alert-success; warning: alert-warning; danger: alert-danger; off: d-none"></div>
+
+</template>
+
+<template data-block="settings">
+  <details class="ol-sec" open>
+    <summary><i class="bi bi-upc-scan" aria-hidden="true"></i><span data-i18n="cardCode">Barcode</span></summary>
+    <div class="ol-sec-body">
+      <div class="mb-3">
+        <label for="format" class="form-label small mb-1" data-i18n="lbl.format">Barcode type</label>
+        <!-- {formats}: every code type of the library, in its groups -->
+        <select id="format" data-key="format" class="form-select"><option>{formats}</option></select>
+        <div class="form-text" id="formatHint"></div>
+      </div>
+      <ul class="nav nav-pills nav-fill mb-3">
+        <li class="nav-item"><button class="nav-link" id="tabSingle" type="button"><i class="bi bi-upc me-1"></i><span data-i18n="mode.single">Single</span></button></li>
+        <li class="nav-item"><button class="nav-link" id="tabBatch" type="button"><i class="bi bi-grid-3x3-gap me-1"></i><span data-i18n="mode.batch">Batch</span></button></li>
+      </ul>
+      <div id="singleWrap">
+        <label for="data" class="form-label small mb-1" data-i18n="lbl.data">Data</label>
+        <input type="text" id="data" data-key="data" class="form-control form-control-lg" autocomplete="off" spellcheck="false">
+      </div>
+      <div id="batchWrap" class="d-none">
+        <label for="batch" class="form-label small mb-1" data-i18n="lbl.batch">Values — one per line</label>
+        <textarea id="batch" data-key="batch" class="form-control" rows="6" spellcheck="false"></textarea>
+        <div class="d-flex align-items-center gap-2 mt-2 flex-wrap">
+          <label for="cols" class="form-label small mb-0 text-nowrap" data-i18n="lbl.cols">Columns</label>
+          <select id="cols" data-key="cols" class="form-select form-select-sm w-auto"><option>1</option><option>2</option><option>3</option><option>4</option></select>
+          <button class="btn btn-sm btn-outline-secondary" id="importCsvBtn" type="button" data-i18n-title="csv.import" title="Import CSV/TXT"><i class="bi bi-filetype-csv"></i></button>
+          <button class="btn btn-sm btn-outline-secondary" id="exportCsvBtn" type="button" data-i18n-title="csv.export" title="Download CSV"><i class="bi bi-download"></i></button>
+          <span class="form-text ms-auto" id="batchCount">0</span>
+          <input type="file" id="csvFile" accept=".csv,.txt,text/csv,text/plain" class="d-none">
+        </div>
+        <div class="card card-body bg-body-tertiary mt-2 p-2">
+          <div class="small fw-semibold mb-2"><i class="bi bi-123 me-1"></i><span data-i18n="an.title">Auto-numbering</span></div>
+          <div class="row g-2 align-items-end">
+            <div class="col-6"><label class="form-label small mb-1" for="anPrefix" data-i18n="an.prefix">Prefix</label><input type="text" class="form-control form-control-sm" id="anPrefix" value="SKU-" autocomplete="off"></div>
+            <div class="col-6"><label class="form-label small mb-1" for="anSuffix" data-i18n="an.suffix">Suffix</label><input type="text" class="form-control form-control-sm" id="anSuffix" autocomplete="off"></div>
+            <div class="col-4"><label class="form-label small mb-1" for="anStart" data-i18n="an.start">Start</label><input type="number" class="form-control form-control-sm" id="anStart" value="1" min="0"></div>
+            <div class="col-4"><label class="form-label small mb-1" for="anCount" data-i18n="an.count">Count</label><input type="number" class="form-control form-control-sm" id="anCount" value="10" min="1" max="200"></div>
+            <div class="col-4"><label class="form-label small mb-1" for="anStep" data-i18n="an.step">Step</label><input type="number" class="form-control form-control-sm" id="anStep" value="1" min="1"></div>
+            <div class="col-7"><label class="form-label small mb-1" for="anPad" data-i18n="an.pad">Digits (0 = as is)</label><input type="number" class="form-control form-control-sm" id="anPad" value="4" min="0" max="12"></div>
+            <div class="col-5 d-grid"><button class="btn btn-sm btn-primary" id="anGenBtn" type="button" data-i18n="an.gen">Generate list</button></div>
+          </div>
+          <div class="form-check form-switch mt-2">
+            <input class="form-check-input" type="checkbox" id="anAppend">
+            <label class="form-check-label small" for="anAppend" data-i18n="an.append">Append to list instead of replacing</label>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </details>
+  <details class="ol-sec" open>
+    <summary><i class="bi bi-sliders" aria-hidden="true"></i><span data-i18n="params">Options</span></summary>
+    <div class="ol-sec-body">
+      <div class="row g-3">
+        <div class="col-12 col-sm-6">
+          <label class="form-label small mb-1 d-flex justify-content-between" for="width"><span data-i18n="lbl.lineWidth">Line width</span><output id="widthOut" class="text-secondary"></output></label>
+          <input id="width" data-key="width" type="range" min="1" max="6" step="0.5" class="form-range">
+        </div>
+        <div class="col-12 col-sm-6">
+          <label class="form-label small mb-1 d-flex justify-content-between" for="height"><span data-i18n="lbl.height">Height</span><output id="heightOut" class="text-secondary"></output></label>
+          <input id="height" data-key="height" type="range" min="30" max="200" step="5" class="form-range">
+        </div>
+        <div class="col-12 col-sm-6">
+          <label class="form-label small mb-1" for="lineColor" data-i18n="lbl.lineColor">Line color</label>
+          <input id="lineColor" data-key="lineColor" type="color" class="form-control form-control-color">
+        </div>
+        <div class="col-12">
+          <div class="form-label small mb-1" data-i18n="lbl.bg">Background</div>
+
+          <fieldset id="bgFieldset"><div id="bgBlock"></div></fieldset>
+        </div>
+        <div class="col-12 col-sm-6">
+          <label class="form-label small mb-1 d-flex justify-content-between" for="fontSize"><span data-i18n="lbl.fontSize">Text size</span><output id="fontSizeOut" class="text-secondary"></output></label>
+          <input id="fontSize" data-key="fontSize" type="range" min="10" max="40" step="1" class="form-range">
+        </div>
+        <div class="col-12 col-sm-6">
+          <label class="form-label small mb-1 d-flex justify-content-between" for="margin"><span data-i18n="lbl.margin">Code margin</span><output id="marginOut" class="text-secondary"></output></label>
+          <input id="margin" data-key="margin" type="range" min="0" max="40" step="2" class="form-range">
+        </div>
+        <div class="col-12">
+          <div class="form-check form-switch"><input class="form-check-input" type="checkbox" id="displayValue" data-key="displayValue"><label class="form-check-label" for="displayValue" data-i18n="lbl.showValue">Show text under code</label></div>
+        </div>
+      </div>
+      <div class="alert alert-warning py-2 px-3 mt-3 mb-0 d-none" id="contrastWarn"><i class="bi bi-exclamation-triangle me-1"></i><span class="small" data-i18n="contrast.warn">Low contrast between lines and background — the code may not scan.</span></div>
+
+    </div>
+  </details>
+  <details class="ol-sec" open>
+    <summary><i class="bi bi-card-image" aria-hidden="true"></i><span data-i18n="cardBackdrop">Backdrop</span></summary>
+    <div class="ol-sec-body">
+      <label for="backdrop" class="form-label small mb-1" data-i18n="lbl.backdrop">Backdrop (label)</label>
+      <!-- {uploaded}: "Your image" once one is loaded; {backdrops}: the ready backdrops of the library, in their groups -->
+      <select id="backdrop" class="form-select mb-2"><option value="" data-i18n="opt.none">No backdrop</option><option value="__upload" data-i18n="opt.upload">Upload your own…</option><option>{uploaded}</option><option>{backdrops}</option></select>
+      <input type="file" id="backdropFile" accept="image/*,.heic,.heif,.avif,.jxl,.tif,.tiff,.psd,.xcf,.ico,.cur,.bmp,.dds,.exr,.hdr,.tga,.pcx,.ppm,.pgm,.pbm,.pnm,.jp2,.j2k,.dng,.cr2,.cr3,.nef,.arw,.orf,.rw2,.raf,.svg" class="d-none">
+      <div class="form-check form-switch mb-2">
+        <input class="form-check-input" type="checkbox" id="whiteCard" data-key="whiteCard">
+        <label class="form-check-label" for="whiteCard"><span data-i18n="lbl.whiteCard">White card under code</span><span class="text-secondary small d-block" data-i18n="lbl.whiteCardHint">keeps the quiet zone — scans on any background</span></label>
+      </div>
+      <div class="row g-3" id="cardControls">
+        <div class="col-12 col-sm-6">
+          <label class="form-label small mb-1 d-flex justify-content-between" for="cardRadius"><span data-i18n="lbl.cardRadius">Corner radius</span><output id="cardRadiusOut" class="text-secondary"></output></label>
+          <input id="cardRadius" data-key="cardRadius" type="range" min="0" max="40" step="1" class="form-range">
+        </div>
+        <div class="col-12 col-sm-6">
+          <label class="form-label small mb-1 d-flex justify-content-between" for="cardPad"><span data-i18n="lbl.cardPad">Padding</span><output id="cardPadOut" class="text-secondary"></output></label>
+          <input id="cardPad" data-key="cardPad" type="range" min="4" max="48" step="1" class="form-range">
+        </div>
+        <div class="col-12 col-sm-6">
+          <label class="form-label small mb-1 d-flex justify-content-between" for="cardBorderW"><span data-i18n="lbl.cardBorderW">Border width</span><output id="cardBorderWOut" class="text-secondary"></output></label>
+          <input id="cardBorderW" data-key="cardBorderW" type="range" min="0" max="8" step="1" class="form-range">
+        </div>
+        <div class="col-12 col-sm-6">
+          <label class="form-label small mb-1" for="cardBorderC" data-i18n="lbl.cardBorderC">Border color</label>
+          <input id="cardBorderC" data-key="cardBorderC" type="color" class="form-control form-control-color">
+        </div>
+      </div>
+
+    </div>
+  </details>
+  <details class="ol-sec" open>
+    <summary><i class="bi bi-tag" aria-hidden="true"></i><span data-i18n="lbl.labelParts">Label: text &amp; logo</span></summary>
+    <div class="ol-sec-body">
+
+      <div id="labelTextFont"></div>
+      <div id="labelExtra">
+        <label class="form-label small mb-1" for="price" data-i18n="ph.price">Price / caption (bottom)</label>
+        <input type="text" class="form-control mb-2" id="price" data-key="price" autocomplete="off">
+        <div class="btn-group">
+          <button class="btn btn-sm btn-outline-secondary" id="logoBtn" type="button"><i class="bi bi-image me-1"></i><span data-i18n="lbl.logo">Logo</span></button>
+          <button class="btn btn-sm btn-outline-danger" id="logoClearBtn" type="button" data-i18n-title="lbl.logoClear" disabled title="Remove logo"><i class="bi bi-x-lg"></i></button>
+        </div>
+        <input type="file" id="logoFile" accept="image/*,.heic,.heif,.avif,.jxl,.tif,.tiff,.psd,.xcf,.ico,.cur,.bmp,.dds,.exr,.hdr,.tga,.pcx,.ppm,.pgm,.pbm,.pnm,.jp2,.j2k,.dng,.cr2,.cr3,.nef,.arw,.orf,.rw2,.raf,.svg" class="d-none">
+      </div>
+
+    </div>
+  </details>
+  <details class="ol-sec" open>
+    <summary><i class="bi bi-aspect-ratio" aria-hidden="true"></i><span data-i18n="cardPreset">Print / PDF size</span></summary>
+    <div class="ol-sec-body">
+      <label for="preset" class="form-label small mb-1" data-i18n="lbl.preset">Size preset (print / PDF)</label>
+      <!-- {presets}: the label rolls and A4 sheets of the library, in their groups -->
+      <select id="preset" data-key="preset" class="form-select"><option value="" data-i18n="preset.auto">Auto (by columns)</option><option>{presets}</option></select>
+      <div class="form-text" data-i18n="preset.hint">Print/PDF layout follows the column count.</div>
+
+    </div>
+  </details>
+</template>
+
+<!-- one code of the list (several values): the interface copies it per value and puts the picture in -->
+<template data-block="batch-cell"><div class="border rounded p-2 text-center bg-body bc-label" role="button"><img alt=""></div></template>
+<!-- a value the code type cannot hold -->
+<template data-block="batch-bad"><div class="border border-danger rounded p-2 text-center text-danger small text-break"></div></template>
+<!-- the print sheet: the library lays the codes out in it -->
+<template data-block="print-grid"><div class="bc-p-grid"></div></template>
+
+<template data-block="export-body">
+  <p class="text-secondary small" data-i18n="exportDesc">Download the code (or all codes of the batch), print it, copy it, or save all settings as a project.</p>
+  <h6 class="text-secondary small text-uppercase" data-i18n="hdr.image">Image</h6>
+
+  <div id="saveBlock" class="mb-3"></div>
+  <h6 class="text-secondary small text-uppercase" data-i18n="hdr.doc">Document</h6>
+  <div class="row g-2 mb-3">
+      <div class="col-6"><button type="button" class="btn btn-outline-primary w-100 text-start" data-export="pdf"><i class="bi bi-filetype-pdf me-2"></i><span data-i18n="dl.pdf">PDF</span></button></div>
+      <div class="col-6"><button type="button" class="btn btn-outline-primary w-100 text-start" data-export="html"><i class="bi bi-filetype-html me-2"></i><span data-i18n="dl.html">HTML</span></button></div>
+      <div class="col-6"><button type="button" class="btn btn-outline-primary w-100 text-start" data-export="zip"><i class="bi bi-file-zip me-2"></i><span data-i18n="dl.zip">ZIP (PNG) — batch</span></button></div>
+      <div class="col-6"><button type="button" class="btn btn-outline-primary w-100 text-start" id="printBtn"><i class="bi bi-printer me-2"></i><span data-i18n="btn.print">Print</span></button></div>
+  </div>
+  <h6 class="text-secondary small text-uppercase" data-i18n="btn.copy">Copy</h6>
+  <div class="row g-2 mb-3">
+      <div class="col-6"><button type="button" class="btn btn-outline-secondary w-100 text-start" data-copy="png"><i class="bi bi-card-image me-2"></i><span data-i18n="cp.png">PNG — image</span></button></div>
+      <div class="col-6"><button type="button" class="btn btn-outline-secondary w-100 text-start" data-copy="svg"><i class="bi bi-filetype-svg me-2"></i><span data-i18n="cp.svg">SVG code — text</span></button></div>
+      <div class="col-6"><button type="button" class="btn btn-outline-secondary w-100 text-start" data-copy="data"><i class="bi bi-link-45deg me-2"></i><span data-i18n="cp.data">Data URL — base64</span></button></div>
+      <div class="col-6"><button type="button" class="btn btn-outline-secondary w-100 text-start" data-copy="img"><i class="bi bi-code-slash me-2"></i><span data-i18n="cp.img">HTML &lt;img&gt; — tag</span></button></div>
+  </div>
+  <h6 class="text-secondary small text-uppercase" data-i18n="hdr.project">Project</h6>
+  <button type="button" class="btn btn-primary w-100" id="exportSaveBtn" data-bs-dismiss="modal"><i class="bi bi-save me-1"></i><span data-i18n="exportSave">Save project (.json)</span></button>
+
+</template>
+
+<!-- the picture in full size; the print area (filled when printing) -->
+<template data-block="modals-extra">
+  <div class="modal fade" id="zoomModal" tabindex="-1">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" data-i18n="fs.title">View</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body text-center bc-stage rounded-bottom">
+          <img id="zoomImg" class="mw-100 h-auto" alt="">
+          <div id="zoomInfo" class="small text-secondary mt-2"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="bcPrintArea" class="d-none"></div>
+</template>

@@ -1,0 +1,20 @@
+/* barcode-generator — only what Bootstrap has no class for. */
+/* the checkerboard behind the code shows a transparent background */
+.bc-stage {
+  min-height: 240px;
+  background: repeating-conic-gradient(var(--bs-secondary-bg) 0 25%, var(--bs-body-bg) 0 50%) 50% / 20px 20px;
+}
+.bc-stage svg, .bc-stage img { max-width: 100%; height: auto; }
+.bc-label { cursor: zoom-in; }
+.bc-grid { display: grid; gap: .75rem; grid-template-columns: repeat(var(--bc-cols, 2), minmax(0, 1fr)); }
+.bc-grid img { max-width: 100%; height: auto; }
+/* printing: only the print area, laid out by preset or by columns */
+@media print {
+  body > *:not(#bcPrintArea) { display: none !important; }
+  #bcPrintArea { display: block !important; background: #fff; color: #000; }
+  .bc-p-grid { display: grid; gap: 8mm; grid-template-columns: repeat(var(--bc-pcols, 2), var(--bc-pcol, 1fr)); align-content: start; }
+  .bc-p-cell { text-align: center; break-inside: avoid; page-break-inside: avoid; }
+  .bc-p-cell img { max-width: 100%; }
+  .bc-p-caption { font: 11px monospace; color: #333; margin-top: 3px; }
+  @page { margin: 12mm; }
+}

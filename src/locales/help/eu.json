@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Hasteko",
+   "Aurrebista eskuinean dago (mugikorrean goian) eta berehala marrazten da berriz; ezarpen-txartelak ezkerrean daude (mugikorrean behean). Aukeratu barra-kode mota, idatzi datuak, egokitu itxura eta ireki «Esportatu» tresna-barran kodea deskargatzeko, inprimatzeko edo kopiatzeko. Aurrebistan klik eginda handituta ikusten da."
+  ],
+  [
+   "Kode motak eta datuak",
+   "Ez dakizu zein aukeratu? CODE 128k edozein testu onartzen du. EAN eta UPC merkataritzako kodeak dira: azken kontrol-digitua berez gehitzen da. Motaren azpiko aholkuak datuek nolakoak izan behar duten esaten du; mota aldatzean adibide egoki bat jartzen da. «Baliozkoa» txapa berdeak datuak motarekin bat datozela esan nahi du."
+  ],
+  [
+   "Sorta, zenbaketa automatikoa eta CSV",
+   "«Sorta» fitxan idatzi balio bat lerro bakoitzeko (gehienez 200) eta aukeratu zutabe kopurua; balio baliogabeak gorriz markatzen dira. Zenbaketa automatikoak SKU-0001, SKU-0002… bezalako zerrenda sortzen du aurrizki, hasiera, kopuru, urrats, digitu kopuru eta atzizkitik. CSV botoiek CSV edo TXT fitxategi baten lehen zutabea kargatzen dute eta zerrenda CSV gisa gordetzen dute."
+  ],
+  [
+   "Kodearen itxura",
+   "Ezarri barren zabalera eta altuera, barren eta atzealdearen koloreak (kolore-botoia edo ImageMagick kolore-izena), atzealde gardena, kodearen azpiko testuaren tamaina, inguruko marjina eta testua erakutsi ala ez. Barren eta atzealdearen kontrastea eskaneatzeko txikiegia denean, abisu bat agertzen da."
+  ],
+  [
+   "Etiketaren atzealdea eta txartel zuria",
+   "Atzealde batek kodea 600 × 360ko etiketa bihurtzen du: aukeratu prest dauden 20 diseinuetako bat edo kargatu zure irudia. Kodearen azpiko txartel zuriak isiltasun-eremua mantentzen du, edozein atzealdetan eskanea dadin; egokitu haren biribiltzea, barne-marjina eta ertza."
+  ],
+  [
+   "Etiketa: izenburua, letra-tipoa, prezioa eta logotipoa",
+   "Kodearen gaineko izenburuak gunearen testu eta letra-tipo blokea erabiltzen du: idatzi, aukeratu letra-tipo bat (edo kargatu zurea) eta lodia edo etzana. Prezioa edo epigrafea kodearen azpian doa, logotipoa gainean. Horietako edozeinekin, kodea txartel zuri baten gainean jartzen da."
+  ],
+  [
+   "Inprimatzeko eta PDF tamaina",
+   "Aukeratu bobina-etiketa baten tamaina (58 × 40, 40 × 30, 30 × 20 mm) edo A4 orri baten antolaketa (3 × 8, 4 × 10, 2 × 7, 5 × 13). Aurrezarpenik gabe, inprimaketak eta PDFak zutabe kopuruari jarraitzen diote. Zuriaren gainean inprimatzen da beti, eskaneatze fidagarrirako."
+  ],
+  [
+   "Esportatu, inprimatu eta kopiatu",
+   "«Esportatu» atalean deskargatu PNG, JPEG, WebP edo SVG (sorta bateko kodeak ZIP batean datoz), PDF orri bat, HTML orri bat edo PNG fitxategien ZIP bat; inprimatu; edo kopiatu PNG irudi bat, SVG kodea, data URL bat edo HTML img etiketa bat."
+  ],
+  [
+   "Desegin, egunkaria eta proiektuak",
+   "Desegin eta Berregin aukerek aldaketa bakoitza atzera eta aurrera eramaten dute; egunkariak ekintzak eta erroreak erakusten ditu. Esportatu ataleko «Gorde proiektua» aukerak ezarpen guztiak gordetzen ditu atzealde eta logotipoarekin; «Inportatu» aukerak berriz kargatzen du, eta han «Leheneratu gorde gabeko lana» aukerak nabigatzaileak automatikoki gordetakoa itzultzen du. Ctrl+Z / Ctrl+Y desegin eta berregin, Ctrl+S esportazioa irekitzen du, Ctrl+P inprimatzen du."
+  ]
+ ]
+}

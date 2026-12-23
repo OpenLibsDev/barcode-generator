@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Erste Schritte",
+   "Die Vorschau ist rechts (auf dem Handy oben) und wird sofort neu gezeichnet; die Einstellungskarten sind links (auf dem Handy unten). Wählen Sie den Barcode-Typ, geben Sie die Daten ein, gestalten Sie den Code und öffnen Sie dann „Export“ in der Werkzeugleiste, um ihn herunterzuladen, zu drucken oder zu kopieren. Ein Klick auf die Vorschau zeigt sie vergrößert."
+  ],
+  [
+   "Barcode-Typen und Daten",
+   "Unsicher, welchen Typ Sie nehmen sollen? CODE 128 nimmt jeden Text an. EAN und UPC sind Handelscodes: Die letzte Prüfziffer wird automatisch ergänzt. Der Hinweis unter dem Typ sagt, wie die Daten aussehen müssen; beim Typwechsel wird ein passendes Beispiel eingesetzt. Das grüne Abzeichen „Gültig“ bedeutet, dass die Daten zum Typ passen."
+  ],
+  [
+   "Stapel, automatische Nummerierung und CSV",
+   "Geben Sie auf der Registerkarte „Stapel“ einen Wert pro Zeile ein (bis zu 200) und wählen Sie die Spaltenzahl; ungültige Werte werden rot markiert. Die automatische Nummerierung erstellt eine Liste wie SKU-0001, SKU-0002… aus Präfix, Start, Anzahl, Schritt, Stellenzahl und Suffix. Die CSV-Schaltflächen laden die erste Spalte einer CSV- oder TXT-Datei und speichern die Liste als CSV."
+  ],
+  [
+   "Aussehen des Codes",
+   "Stellen Sie Strichbreite und Höhe, Strich- und Hintergrundfarbe (Farbschaltfläche oder ImageMagick-Farbname), einen transparenten Hintergrund, die Größe der Schrift unter dem Code, den Rand darum und die Anzeige der Schrift ein. Ist der Kontrast zwischen Strichen und Hintergrund zum Scannen zu gering, erscheint eine Warnung."
+  ],
+  [
+   "Hintergrund und weiße Karte",
+   "Ein Hintergrund macht aus dem Code ein Etikett von 600 × 360: Wählen Sie eines von 20 fertigen Designs oder laden Sie ein eigenes Bild hoch. Die weiße Karte unter dem Code hält die Ruhezone frei, sodass er auf jedem Hintergrund scannbar ist; stellen Sie Eckenradius, Innenabstand und Rahmen ein."
+  ],
+  [
+   "Etikett: Titel, Schrift, Preis und Logo",
+   "Der Titel über dem Code nutzt den Text- und Schriftblock der Website: Geben Sie ihn ein, wählen Sie eine Schrift (oder laden Sie eine eigene hoch) und fett oder kursiv. Der Preis oder die Beschriftung steht unter dem Code, das Logo darüber. Mit jedem davon liegt der Code auf einer weißen Karte."
+  ],
+  [
+   "Druck- und PDF-Größe",
+   "Wählen Sie eine Rollenetikettengröße (58 × 40, 40 × 30, 30 × 20 mm) oder ein A4-Bogenlayout (3 × 8, 4 × 10, 2 × 7, 5 × 13). Ohne Vorgabe folgen Druck und PDF der Spaltenzahl. Gedruckt wird immer auf Weiß, damit sicher gescannt werden kann."
+  ],
+  [
+   "Export, Druck und Kopieren",
+   "Laden Sie unter „Export“ PNG, JPEG, WebP oder SVG herunter (die Codes eines Stapels kommen in einer ZIP), eine PDF-Seite, eine HTML-Seite oder eine ZIP mit PNG-Dateien; drucken Sie; oder kopieren Sie ein PNG-Bild, SVG-Code, eine Data-URL oder ein HTML-img-Tag."
+  ],
+  [
+   "Rückgängig, Protokoll und Projekte",
+   "Rückgängig und Wiederholen nehmen jede Änderung zurück und stellen sie wieder her; das Protokoll listet Aktionen und Fehler. „Projekt speichern“ unter Export bewahrt alle Einstellungen samt Hintergrund und Logo; „Import“ lädt es wieder, und „Nicht gespeicherte Arbeit wiederherstellen“ dort holt zurück, was der Browser automatisch gespeichert hat. Strg+Z / Strg+Y machen rückgängig und wiederholen, Strg+S öffnet den Export, Strg+P druckt."
+  ]
+ ]
+}

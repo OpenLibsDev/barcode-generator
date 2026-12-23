@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Pour commencer",
+   "L'aperçu est à droite (en haut sur un téléphone) et se redessine aussitôt ; les cartes de réglages sont à gauche (en dessous sur un téléphone). Choisissez le type de code-barres, saisissez les données, réglez l'apparence, puis ouvrez « Exporter » dans la barre d'outils pour télécharger, imprimer ou copier le code. Un clic sur l'aperçu l'agrandit."
+  ],
+  [
+   "Types de codes-barres et données",
+   "Vous hésitez ? CODE 128 accepte n'importe quel texte. EAN et UPC sont des codes commerciaux : le dernier chiffre de contrôle est ajouté pour vous. L'indication sous le type dit ce que doivent être les données ; quand le type change, un exemple adapté est inséré. Le badge vert « Valide » signifie que les données conviennent au type."
+  ],
+  [
+   "Lot, numérotation automatique et CSV",
+   "Dans l'onglet « Lot », saisissez une valeur par ligne (jusqu'à 200) et choisissez le nombre de colonnes ; les valeurs invalides sont marquées en rouge. La numérotation automatique crée une liste comme SKU-0001, SKU-0002… à partir d'un préfixe, d'un départ, d'un nombre, d'un pas, d'un nombre de chiffres et d'un suffixe. Les boutons CSV chargent la première colonne d'un fichier CSV ou TXT et enregistrent la liste en CSV."
+  ],
+  [
+   "Apparence du code",
+   "Réglez la largeur des barres et la hauteur, les couleurs des barres et du fond (bouton de couleur ou nom de couleur ImageMagick), un fond transparent, la taille du texte sous le code, la marge autour et l'affichage du texte. Un avertissement apparaît quand le contraste entre barres et fond est trop faible pour la lecture."
+  ],
+  [
+   "Fond d'étiquette et carte blanche",
+   "Un fond transforme le code en étiquette de 600 × 360 : choisissez l'un des 20 modèles prêts ou importez votre image. La carte blanche sous le code garde la zone de silence, il se lit donc sur n'importe quel fond ; réglez son arrondi, sa marge intérieure et sa bordure."
+  ],
+  [
+   "Étiquette : titre, police, prix et logo",
+   "Le titre au-dessus du code utilise le bloc texte et police du site : saisissez-le, choisissez une police (ou importez la vôtre) et gras ou italique. Le prix ou la légende se place sous le code, le logo au-dessus. Avec l'un d'eux, le code est posé sur une carte blanche."
+  ],
+  [
+   "Taille pour l'impression et le PDF",
+   "Choisissez une taille d'étiquette en rouleau (58 × 40, 40 × 30, 30 × 20 mm) ou une planche A4 (3 × 8, 4 × 10, 2 × 7, 5 × 13). Sans préréglage, l'impression et le PDF suivent le nombre de colonnes. L'impression se fait toujours sur blanc pour une lecture fiable."
+  ],
+  [
+   "Export, impression et copie",
+   "Dans « Exporter », téléchargez PNG, JPEG, WebP ou SVG (les codes d'un lot arrivent dans un ZIP), une page PDF, une page HTML ou un ZIP de fichiers PNG ; imprimez ; ou copiez une image PNG, le code SVG, une URL de données ou une balise HTML img."
+  ],
+  [
+   "Annulation, journal et projets",
+   "Annuler et Rétablir reviennent sur chaque modification ; le journal liste actions et erreurs. « Enregistrer le projet » dans Exporter garde tous les réglages avec le fond et le logo ; « Importer » le recharge, et « Restaurer le travail non enregistré » y récupère ce que le navigateur a enregistré automatiquement. Ctrl+Z / Ctrl+Y annulent et rétablissent, Ctrl+S ouvre l'export, Ctrl+P imprime."
+  ]
+ ]
+}

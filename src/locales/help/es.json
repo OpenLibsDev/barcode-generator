@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Primeros pasos",
+   "La vista previa está a la derecha (arriba en el móvil) y se redibuja al instante; las tarjetas de ajustes están a la izquierda (abajo en el móvil). Elija el tipo de código, escriba los datos, ajuste el aspecto y abra «Exportar» en la barra de herramientas para descargarlo, imprimirlo o copiarlo. Un clic en la vista previa la amplía."
+  ],
+  [
+   "Tipos de código y datos",
+   "¿No sabe cuál elegir? CODE 128 acepta cualquier texto. EAN y UPC son códigos comerciales: el último dígito de control se añade solo. La pista bajo el tipo indica cómo deben ser los datos; al cambiar el tipo se pone un ejemplo adecuado. La insignia verde «Válido» significa que los datos encajan con el tipo."
+  ],
+  [
+   "Lote, numeración automática y CSV",
+   "En la pestaña «Lote» escriba un valor por línea (hasta 200) y elija el número de columnas; los valores no válidos se marcan en rojo. La numeración automática crea una lista como SKU-0001, SKU-0002… a partir de un prefijo, inicio, cantidad, paso, número de dígitos y sufijo. Los botones CSV cargan la primera columna de un archivo CSV o TXT y guardan la lista como CSV."
+  ],
+  [
+   "Aspecto del código",
+   "Ajuste el ancho de las barras y la altura, los colores de las barras y del fondo (botón de color o nombre de color de ImageMagick), un fondo transparente, el tamaño del texto bajo el código, el margen alrededor y si se muestra el texto. Si el contraste entre barras y fondo es demasiado bajo para escanear, aparece un aviso."
+  ],
+  [
+   "Fondo de etiqueta y tarjeta blanca",
+   "Un fondo convierte el código en una etiqueta de 600 × 360: elija uno de los 20 diseños listos o suba su propia imagen. La tarjeta blanca bajo el código mantiene la zona de silencio, así se escanea sobre cualquier fondo; ajuste su redondeo, relleno y borde."
+  ],
+  [
+   "Etiqueta: título, fuente, precio y logotipo",
+   "El título sobre el código usa el bloque de texto y fuente del sitio: escríbalo, elija una fuente (o suba la suya) y negrita o cursiva. El precio o la leyenda va bajo el código, el logotipo encima. Con cualquiera de ellos, el código se coloca sobre una tarjeta blanca."
+  ],
+  [
+   "Tamaño de impresión y PDF",
+   "Elija un tamaño de etiqueta en rollo (58 × 40, 40 × 30, 30 × 20 mm) o una hoja A4 (3 × 8, 4 × 10, 2 × 7, 5 × 13). Sin ajuste predefinido, la impresión y el PDF siguen el número de columnas. La impresión es siempre sobre blanco para un escaneo fiable."
+  ],
+  [
+   "Exportar, imprimir y copiar",
+   "En «Exportar» descargue PNG, JPEG, WebP o SVG (los códigos de un lote llegan en un ZIP), una página PDF, una página HTML o un ZIP de archivos PNG; imprima; o copie una imagen PNG, el código SVG, una URL de datos o una etiqueta HTML img."
+  ],
+  [
+   "Deshacer, registro y proyectos",
+   "Deshacer y Rehacer revierten y repiten cada cambio; el registro muestra acciones y errores. «Guardar proyecto» en Exportar conserva todos los ajustes con el fondo y el logotipo; «Importar» lo vuelve a cargar, y «Restaurar el trabajo no guardado» recupera allí lo que el navegador guardó automáticamente. Ctrl+Z / Ctrl+Y deshacen y rehacen, Ctrl+S abre la exportación, Ctrl+P imprime."
+  ]
+ ]
+}

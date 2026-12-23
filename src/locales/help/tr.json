@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Başlarken",
+   "Önizleme sağda (telefonda üstte) ve hemen yeniden çizilir; ayar kartları solda (telefonda altta). Barkod türünü seçin, verileri yazın, görünümü ayarlayın, ardından kodu indirmek, yazdırmak veya kopyalamak için araç çubuğundaki “Dışa aktar”ı açın. Önizlemeye tıklamak onu büyütür."
+  ],
+  [
+   "Barkod türleri ve veriler",
+   "Hangisini seçeceğinizden emin değil misiniz? CODE 128 her metni kabul eder. EAN ve UPC ticari kodlardır: son kontrol hanesi kendiliğinden eklenir. Türün altındaki ipucu verilerin nasıl olması gerektiğini söyler; tür değişince uygun bir örnek yazılır. Yeşil “Geçerli” rozeti verilerin türe uyduğunu gösterir."
+  ],
+  [
+   "Parti, otomatik numaralandırma ve CSV",
+   "“Parti” sekmesinde her satıra bir değer yazın (en fazla 200) ve sütun sayısını seçin; geçersiz değerler kırmızıyla işaretlenir. Otomatik numaralandırma önek, başlangıç, adet, adım, basamak sayısı ve sonekten SKU-0001, SKU-0002… gibi bir liste oluşturur. CSV düğmeleri bir CSV veya TXT dosyasının ilk sütununu yükler ve listeyi CSV olarak kaydeder."
+  ],
+  [
+   "Kodun görünümü",
+   "Çizgi genişliğini ve yüksekliği, çizgi ve arka plan renklerini (renk düğmesi veya ImageMagick renk adı), şeffaf arka planı, kodun altındaki metnin boyutunu, çevresindeki boşluğu ve metnin gösterilip gösterilmeyeceğini ayarlayın. Çizgilerle arka plan arasındaki kontrast okutmak için çok düşükse bir uyarı çıkar."
+  ],
+  [
+   "Etiket arka planı ve beyaz kart",
+   "Arka plan kodu 600 × 360 boyutunda bir etikete dönüştürür: 20 hazır tasarımdan birini seçin veya kendi resminizi yükleyin. Kodun altındaki beyaz kart sessiz bölgeyi korur, böylece kod her arka planda okunur; köşe yuvarlaklığını, iç boşluğu ve kenarlığı ayarlayın."
+  ],
+  [
+   "Etiket: başlık, yazı tipi, fiyat ve logo",
+   "Kodun üstündeki başlık sitenin metin ve yazı tipi bloğunu kullanır: yazın, bir yazı tipi seçin (ya da kendinizinkini yükleyin) ve kalın veya italik yapın. Fiyat veya açıklama kodun altına, logo üstüne gelir. Bunlardan herhangi biriyle kod beyaz bir kartın üzerine yerleşir."
+  ],
+  [
+   "Yazdırma ve PDF boyutu",
+   "Bir rulo etiket boyutu (58 × 40, 40 × 30, 30 × 20 mm) veya bir A4 sayfa düzeni (3 × 8, 4 × 10, 2 × 7, 5 × 13) seçin. Hazır ayar olmadan yazdırma ve PDF sütun sayısını izler. Güvenilir okuma için her zaman beyaz üzerine yazdırılır."
+  ],
+  [
+   "Dışa aktarma, yazdırma ve kopyalama",
+   "“Dışa aktar”da PNG, JPEG, WebP veya SVG (bir partinin kodları tek ZIP'te gelir), bir PDF sayfası, bir HTML sayfası veya PNG dosyalarından oluşan bir ZIP indirin; yazdırın; ya da bir PNG resmi, SVG kodu, data URL veya HTML img etiketi kopyalayın."
+  ],
+  [
+   "Geri alma, günlük ve projeler",
+   "Geri al ve Yinele her değişikliği geri alır ve yineler; günlük eylemleri ve hataları gösterir. Dışa aktar'daki “Projeyi kaydet” tüm ayarları arka plan ve logoyla birlikte saklar; “İçe aktar” onu geri yükler ve oradaki “Kaydedilmemiş çalışmayı geri yükle” tarayıcının otomatik kaydettiğini geri getirir. Ctrl+Z / Ctrl+Y geri alır ve yineler, Ctrl+S dışa aktarmayı açar, Ctrl+P yazdırır."
+  ]
+ ]
+}

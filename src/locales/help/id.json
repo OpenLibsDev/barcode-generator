@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Memulai",
+   "Pratinjau ada di kanan (di atas pada ponsel) dan langsung digambar ulang; kartu pengaturan ada di kiri (di bawah pada ponsel). Pilih jenis barcode, ketik data, atur tampilan, lalu buka “Ekspor” di bilah alat untuk mengunduh, mencetak, atau menyalinnya. Klik pratinjau untuk memperbesarnya."
+  ],
+  [
+   "Jenis barcode dan data",
+   "Bingung memilih? CODE 128 menerima teks apa pun. EAN dan UPC adalah kode ritel: digit periksa terakhir ditambahkan otomatis. Petunjuk di bawah jenis menjelaskan bentuk data yang diperlukan; saat jenis berganti, contoh yang sesuai diisikan. Lencana hijau “Valid” berarti data cocok dengan jenisnya."
+  ],
+  [
+   "Kumpulan, penomoran otomatis, dan CSV",
+   "Di tab “Kumpulan” ketik satu nilai per baris (hingga 200) dan pilih jumlah kolom; nilai yang tidak valid ditandai merah. Penomoran otomatis membuat daftar seperti SKU-0001, SKU-0002… dari awalan, nilai awal, jumlah, langkah, jumlah digit, dan akhiran. Tombol CSV memuat kolom pertama file CSV atau TXT dan menyimpan daftar sebagai CSV."
+  ],
+  [
+   "Tampilan kode",
+   "Atur lebar garis dan tinggi, warna garis dan latar (tombol warna atau nama warna ImageMagick), latar transparan, ukuran teks di bawah kode, margin di sekitarnya, dan apakah teks ditampilkan. Peringatan muncul bila kontras garis dan latar terlalu rendah untuk dipindai."
+  ],
+  [
+   "Latar label dan kartu putih",
+   "Latar mengubah kode menjadi label 600 × 360: pilih salah satu dari 20 desain siap pakai atau unggah gambar Anda sendiri. Kartu putih di bawah kode menjaga zona tenang sehingga kode terbaca di latar apa pun; atur sudut membulat, jarak dalam, dan bingkainya."
+  ],
+  [
+   "Label: judul, font, harga, dan logo",
+   "Judul di atas kode memakai blok teks dan font situs: ketik, pilih font (atau unggah milik Anda), serta tebal atau miring. Harga atau keterangan ditaruh di bawah kode, logo di atasnya. Dengan salah satunya, kode diletakkan di atas kartu putih."
+  ],
+  [
+   "Ukuran cetak dan PDF",
+   "Pilih ukuran label gulung (58 × 40, 40 × 30, 30 × 20 mm) atau tata letak lembar A4 (3 × 8, 4 × 10, 2 × 7, 5 × 13). Tanpa preset, cetak dan PDF mengikuti jumlah kolom. Pencetakan selalu di atas putih agar pemindaian andal."
+  ],
+  [
+   "Ekspor, cetak, dan salin",
+   "Di “Ekspor” unduh PNG, JPEG, WebP, atau SVG (kode dari kumpulan datang dalam satu ZIP), halaman PDF, halaman HTML, atau ZIP berisi file PNG; cetak; atau salin gambar PNG, kode SVG, data URL, atau tag HTML img."
+  ],
+  [
+   "Urungkan, jurnal, dan proyek",
+   "Urungkan dan Ulangi mundur dan maju pada setiap perubahan; jurnal menampilkan tindakan dan kesalahan. “Simpan proyek” di Ekspor menyimpan semua pengaturan beserta latar dan logo; “Impor” memuatnya kembali, dan “Pulihkan pekerjaan yang belum disimpan” di sana mengembalikan apa yang disimpan browser secara otomatis. Ctrl+Z / Ctrl+Y mengurungkan dan mengulangi, Ctrl+S membuka ekspor, Ctrl+P mencetak."
+  ]
+ ]
+}

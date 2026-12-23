@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Primii pași",
+   "Previzualizarea este în dreapta (sus pe telefon) și se redesenează imediat; cardurile de setări sunt în stânga (jos pe telefon). Alegeți tipul codului, introduceți datele, reglați aspectul, apoi deschideți „Exportă” din bara de instrumente pentru a descărca, tipări sau copia codul. Un clic pe previzualizare o mărește."
+  ],
+  [
+   "Tipuri de coduri și date",
+   "Nu știți ce tip să alegeți? CODE 128 acceptă orice text. EAN și UPC sunt coduri comerciale: ultima cifră de control se adaugă singură. Indicația de sub tip spune cum trebuie să fie datele; la schimbarea tipului se pune un exemplu potrivit. Insigna verde „Valid” arată că datele se potrivesc tipului."
+  ],
+  [
+   "Lot, numerotare automată și CSV",
+   "În fila „Lot” introduceți câte o valoare pe rând (până la 200) și alegeți numărul de coloane; valorile nevalide sunt marcate cu roșu. Numerotarea automată creează o listă ca SKU-0001, SKU-0002… din prefix, început, număr, pas, număr de cifre și sufix. Butoanele CSV încarcă prima coloană a unui fișier CSV sau TXT și salvează lista ca CSV."
+  ],
+  [
+   "Aspectul codului",
+   "Setați lățimea barelor și înălțimea, culorile barelor și ale fundalului (buton de culoare sau nume de culoare ImageMagick), un fundal transparent, mărimea textului de sub cod, marginea din jur și afișarea textului. Când contrastul dintre bare și fundal e prea mic pentru scanare apare un avertisment."
+  ],
+  [
+   "Fundalul etichetei și cardul alb",
+   "Un fundal transformă codul într-o etichetă de 600 × 360: alegeți unul din cele 20 de modele gata făcute sau încărcați propria imagine. Cardul alb de sub cod păstrează zona liniștită, astfel codul se scanează pe orice fundal; reglați rotunjirea, spațierea și chenarul."
+  ],
+  [
+   "Eticheta: titlu, font, preț și siglă",
+   "Titlul de deasupra codului folosește blocul de text și font al site-ului: scrieți-l, alegeți un font (sau încărcați-l pe al vostru) și aldin sau cursiv. Prețul sau legenda stă sub cod, sigla deasupra. Cu oricare dintre ele, codul stă pe un card alb."
+  ],
+  [
+   "Mărimea pentru tipărire și PDF",
+   "Alegeți o mărime de etichetă pe rolă (58 × 40, 40 × 30, 30 × 20 mm) sau o coală A4 (3 × 8, 4 × 10, 2 × 7, 5 × 13). Fără presetare, tipărirea și PDF-ul urmează numărul de coloane. Tipărirea se face mereu pe alb pentru o scanare sigură."
+  ],
+  [
+   "Export, tipărire și copiere",
+   "În „Exportă” descărcați PNG, JPEG, WebP sau SVG (codurile unui lot vin într-un ZIP), o pagină PDF, o pagină HTML sau un ZIP cu fișiere PNG; tipăriți; sau copiați o imagine PNG, codul SVG, un data URL sau o etichetă HTML img."
+  ],
+  [
+   "Anulare, jurnal și proiecte",
+   "Anulează și Refă duc înapoi și înainte orice modificare; jurnalul arată acțiunile și erorile. „Salvează proiectul” din Export păstrează toate setările împreună cu fundalul și sigla; „Importă” îl reîncarcă, iar „Restaurează lucrul nesalvat” aduce acolo ce a salvat automat browserul. Ctrl+Z / Ctrl+Y anulează și refac, Ctrl+S deschide exportul, Ctrl+P tipărește."
+  ]
+ ]
+}

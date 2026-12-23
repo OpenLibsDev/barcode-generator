@@ -1,0 +1,40 @@
+{
+ "sections": [
+  [
+   "Hapat e parë",
+   "Pamja paraprake është djathtas (në telefon lart) dhe rivizatohet menjëherë; kartat e cilësimeve janë majtas (në telefon poshtë). Zgjidhni llojin e kodit, shkruani të dhënat, rregulloni pamjen, pastaj hapni „Eksporto“ në shiritin e veglave për ta shkarkuar, shtypur ose kopjuar. Klikimi mbi pamjen paraprake e zmadhon."
+  ],
+  [
+   "Llojet e kodeve dhe të dhënat",
+   "Nuk e dini cilin të zgjidhni? CODE 128 pranon çdo tekst. EAN dhe UPC janë kode tregtare: shifra e fundit e kontrollit shtohet vetë. Ndihma nën llojin tregon si duhet të jenë të dhënat; kur ndryshon lloji vendoset një shembull i përshtatshëm. Distinktivi i gjelbër „I vlefshëm“ do të thotë se të dhënat i përshtaten llojit."
+  ],
+  [
+   "Grupi, numërimi automatik dhe CSV",
+   "Te skeda „Grup“ shkruani një vlerë për rresht (deri në 200) dhe zgjidhni numrin e kolonave; vlerat e pavlefshme shënohen me të kuqe. Numërimi automatik krijon një listë si SKU-0001, SKU-0002… nga parashtesa, fillimi, sasia, hapi, numri i shifrave dhe prapashtesa. Butonat CSV ngarkojnë kolonën e parë të një skedari CSV ose TXT dhe e ruajnë listën si CSV."
+  ],
+  [
+   "Pamja e kodit",
+   "Caktoni gjerësinë e vijave dhe lartësinë, ngjyrat e vijave dhe të sfondit (buton ngjyre ose emër ngjyre ImageMagick), sfond transparent, madhësinë e tekstit nën kod, mënjanën rreth tij dhe nëse shfaqet teksti. Kur kontrasti mes vijave dhe sfondit është shumë i ulët për skanim, shfaqet një paralajmërim."
+  ],
+  [
+   "Sfondi i etiketës dhe karta e bardhë",
+   "Një sfond e kthen kodin në etiketë 600 × 360: zgjidhni një nga 20 dizajnet e gatshme ose ngarkoni figurën tuaj. Karta e bardhë nën kod ruan zonën e qetë, ndaj kodi skanohet mbi çdo sfond; rregulloni rrumbullakimin, hapësirën e brendshme dhe kufirin."
+  ],
+  [
+   "Etiketa: titulli, shkronjat, çmimi dhe logoja",
+   "Titulli mbi kod përdor bllokun e tekstit dhe shkronjave të faqes: shkruajeni, zgjidhni një font (ose ngarkoni tuajin) dhe të trasha ose të pjerrëta. Çmimi ose mbishkrimi vihet nën kod, logoja sipër. Me cilindo prej tyre kodi vendoset mbi një kartë të bardhë."
+  ],
+  [
+   "Madhësia për shtyp dhe PDF",
+   "Zgjidhni një madhësi etikete në rul (58 × 40, 40 × 30, 30 × 20 mm) ose një fletë A4 (3 × 8, 4 × 10, 2 × 7, 5 × 13). Pa paracaktim, shtypja dhe PDF-ja ndjekin numrin e kolonave. Shtypet gjithmonë mbi të bardhë për skanim të sigurt."
+  ],
+  [
+   "Eksporti, shtypja dhe kopjimi",
+   "Te „Eksporto“ shkarkoni PNG, JPEG, WebP ose SVG (kodet e një grupi vijnë në një ZIP), një faqe PDF, një faqe HTML ose një ZIP me skedarë PNG; shtypni; ose kopjoni një figurë PNG, kodin SVG, një data URL ose një etiketë HTML img."
+  ],
+  [
+   "Zhbërja, ditari dhe projektet",
+   "Zhbëj dhe Ribëj kthejnë mbrapsht dhe përpara çdo ndryshim; ditari tregon veprimet dhe gabimet. „Ruaj projektin“ te Eksporti mban të gjitha cilësimet me sfondin dhe logon; „Importo“ e ngarkon përsëri, dhe aty „Rikthe punën e paruajtur“ kthen atë që shfletuesi ruajti vetë. Ctrl+Z / Ctrl+Y zhbëjnë dhe ribëjnë, Ctrl+S hap eksportin, Ctrl+P shtyp."
+  ]
+ ]
+}
