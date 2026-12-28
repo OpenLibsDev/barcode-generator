@@ -6,6 +6,13 @@
 
 [Live app](https://openlibs.dev/en/app/barcode-generator/) · [Documentation](https://openlibs.dev/en/lib/barcode-generator/) · [Demo page](demo/index.html) · [npm](https://www.npmjs.com/package/@openlibsdev/barcode-generator) · [All OpenLibs libraries](https://openlibs.dev/en/lib/)
 
+<a href="https://openlibs.dev/en/app/barcode-generator/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OpenLibsDev/barcode-generator/main/.github/screenshots/dark.png">
+    <img src="https://raw.githubusercontent.com/OpenLibsDev/barcode-generator/main/.github/screenshots/light.png" alt="Barcode generator: the app" width="880">
+  </picture>
+</a>
+
 `@openlibsdev/barcode-generator` is the code of the free [Barcode generator](https://openlibs.dev/en/app/barcode-generator/) app on OpenLibs, in two parts:
 
 - **the library** — `import BarcodeGenerator from "@openlibsdev/barcode-generator"`: an ES module with no interface and no texts, for your own UI;
