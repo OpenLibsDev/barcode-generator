@@ -1,5 +1,7 @@
 # Barcode generator
 
+[![npm](https://img.shields.io/npm/v/@openlibsdev/barcode-generator?label=npm&color=0d6efd)](https://www.npmjs.com/package/@openlibsdev/barcode-generator) [![CI](https://github.com/OpenLibsDev/barcode-generator/actions/workflows/ci.yml/badge.svg)](https://github.com/OpenLibsDev/barcode-generator/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-198754)](https://github.com/OpenLibsDev/barcode-generator/blob/main/LICENSE) [![Texts in 29 languages](https://img.shields.io/badge/texts-29_languages-6f42c1)](https://openlibs.dev/en/lib/barcode-generator/)
+
 **Barcodes of 18 types (Code 128, Code 39, EAN, UPC, ITF, MSI, Pharmacode, Codabar) with labels, check digits, batch numbering, CSV and printable label sheets. Export to SVG, PNG, JPEG, WebP, PDF and ZIP.**
 
 [Live app](https://openlibs.dev/en/app/barcode-generator/) · [Documentation](https://openlibs.dev/en/lib/barcode-generator/) · [Demo page](demo/index.html) · [npm](https://www.npmjs.com/package/@openlibsdev/barcode-generator) · [All OpenLibs libraries](https://openlibs.dev/en/lib/)
@@ -10,6 +12,8 @@
 - **the app** — `import { init } from "@openlibsdev/barcode-generator/ui"`: the same app as on openlibs.dev, with its HTML template, styles, texts in 29 languages and a light and a dark theme, built on [App-Kit](https://github.com/OpenLibsDev/app-kit).
 
 It runs in the browser: files are processed on the device and are not uploaded anywhere. Free, no sign-up.
+
+**Documentation in 29 languages:** [العربية](https://openlibs.dev/ar/lib/barcode-generator/) · [བོད་ཡིག](https://openlibs.dev/bo/lib/barcode-generator/) · [Català](https://openlibs.dev/ca/lib/barcode-generator/) · [Čeština](https://openlibs.dev/cs/lib/barcode-generator/) · [Deutsch](https://openlibs.dev/de/lib/barcode-generator/) · [English](https://openlibs.dev/en/lib/barcode-generator/) · [Español](https://openlibs.dev/es/lib/barcode-generator/) · [Euskara](https://openlibs.dev/eu/lib/barcode-generator/) · [فارسی](https://openlibs.dev/fa/lib/barcode-generator/) · [Français](https://openlibs.dev/fr/lib/barcode-generator/) · [עברית](https://openlibs.dev/he/lib/barcode-generator/) · [हिन्दी](https://openlibs.dev/hi/lib/barcode-generator/) · [Hrvatski](https://openlibs.dev/hr/lib/barcode-generator/) · [Magyar](https://openlibs.dev/hu/lib/barcode-generator/) · [Bahasa Indonesia](https://openlibs.dev/id/lib/barcode-generator/) · [Íslenska](https://openlibs.dev/is/lib/barcode-generator/) · [Italiano](https://openlibs.dev/it/lib/barcode-generator/) · [日本語](https://openlibs.dev/ja/lib/barcode-generator/) · [한국어](https://openlibs.dev/ko/lib/barcode-generator/) · [Polski](https://openlibs.dev/pl/lib/barcode-generator/) · [Português](https://openlibs.dev/pt/lib/barcode-generator/) · [Português (Brasil)](https://openlibs.dev/pt-BR/lib/barcode-generator/) · [Română](https://openlibs.dev/ro/lib/barcode-generator/) · [Русский](https://openlibs.dev/ru/lib/barcode-generator/) · [Shqip](https://openlibs.dev/sq/lib/barcode-generator/) · [Türkçe](https://openlibs.dev/tr/lib/barcode-generator/) · [Українська](https://openlibs.dev/uk/lib/barcode-generator/) · [简体中文](https://openlibs.dev/zh-Hans/lib/barcode-generator/) · [繁體中文](https://openlibs.dev/zh-Hant/lib/barcode-generator/)
 
 ## Install
 
@@ -102,6 +106,16 @@ Some files are loaded only when they are needed (`@imagemagick/magick-wasm`, `@i
 - `BarcodeGenerator.values(s)` — All values of the batch: one value, a list or automatic numbering.
 
 The full reference, in 29 languages: https://openlibs.dev/en/lib/barcode-generator/ · TypeScript types: `index.d.ts`.
+
+## React, Vue and Svelte
+
+Ready components, one file each: they draw when they mount, follow new props and clean up when they unmount.
+
+- React 18 and 19: [`examples/react/Barcode.jsx`](https://github.com/OpenLibsDev/barcode-generator/blob/main/examples/react/Barcode.jsx)
+- Vue 3 (`<script setup>`): [`examples/vue/Barcode.vue`](https://github.com/OpenLibsDev/barcode-generator/blob/main/examples/vue/Barcode.vue)
+- Svelte 5 (runes): [`examples/svelte/Barcode.svelte`](https://github.com/OpenLibsDev/barcode-generator/blob/main/examples/svelte/Barcode.svelte)
+
+Install the library with npm, and give the page the import map of the files it loads at run time (above). With server rendering (Next.js, Nuxt, SvelteKit), show the component only in the browser. On the [documentation page](https://openlibs.dev/en/lib/barcode-generator/#usage) each one opens as a ready Vite project on StackBlitz.
 
 ## The app
 
@@ -219,13 +233,17 @@ It loads the package's own files from `../src/` and the rest from jsDelivr.
 | [bootstrap-icons](https://icons.getbootstrap.com/) | 1.11.3 | MIT |
 | [dejavu-fonts-ttf](https://dejavu-fonts.github.io/) | 2.37.3 | Bitstream-Vera |
 | [Google Fonts](https://fonts.google.com/) |  | OFL-1.1 (each font its own) |
-| [harfbuzzjs](https://www.npmjs.com/package/harfbuzzjs) |  | ? |
+| [harfbuzzjs](https://harfbuzz.github.io/harfbuzzjs) | 1.6.4 | MIT |
 | [imagetracerjs](https://github.com/jankovicsandras/imagetracerjs#readme) | 1.2.6 | Unlicense |
 | [jsbarcode](https://github.com/lindell/JsBarcode#readme) | 3.11.6 | MIT |
 | [jspdf](https://github.com/parallax/jsPDF) | 4.2.1 | MIT |
 | [jszip](https://github.com/Stuk/jszip) | 3.10.1 | (MIT OR GPL-3.0-or-later) |
 
 Each is loaded from its own address (jsDelivr, esm.sh, unpkg or the import map you give); this package holds none of their files.
+
+## Contributing
+
+Bug reports, ideas and better translations are welcome: see [CONTRIBUTING.md](https://github.com/OpenLibsDev/barcode-generator/blob/main/CONTRIBUTING.md). A security problem: please report it privately, as [SECURITY.md](https://github.com/OpenLibsDev/barcode-generator/blob/main/SECURITY.md) says.
 
 ## License
 
